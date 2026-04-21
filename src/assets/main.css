@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px;
+    background-color: #1a1f26;
+    border: 1px solid #2d343e;
+    border-radius: 6px;
+    color: white;
+    outline: none;
+}
+
+.btn {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    background: #eee;
+}
+
+.primary-btn {
+    height: 45px;
+    padding: 0 20px;
+}
+
+.filter-btn {
+    height: 35px;
+    padding: 0 15px;
+    font-size: 0.9rem;
+}
+
+.task-card {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.card {
+    background-color: #5596d8;
+    border-radius: 8px;
+    min-height: 80px; /* min-height es mejor que height fijo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 2. Ajustamos el grid para que sea fluido */
+.grid-container {
+    display: flex;
+    flex-direction: column; /* Cambiamos a Flex para mejor control de flujo vertical */
+    gap: 20px;
+    width: 90%;
+    max-width: 400px;
+    margin: 0 auto; /* Asegura centrado horizontal */
+}
+
+/* Mantenemos tus estilos de botones y cards que ya funcionan */
+.grid-section {
+    display: flex;
+    flex-direction: column;
+}
